@@ -70,7 +70,7 @@ httpd.serve_forever()
 
 ## OUTPUT:
 
-https://photos.app.goo.gl/jPZBkkkBJ9GKEHEdA
+https://photos.app.goo.gl/xXCgUiTj6QnAFhf36
 
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
